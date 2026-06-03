@@ -1,0 +1,9 @@
+<dict>
+    <!-- ...existing keys... -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>This app needs access to your photo library</string>
+    <key>NSCameraUsageDescription</key>
+    <string>This app needs access to your camera</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app needs access to your microphone</string>
+</dict>
